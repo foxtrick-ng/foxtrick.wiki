@@ -1,5 +1,5 @@
 ### Introduction
-The 'Foxtrick CDN' is basically a fancy way of saying the Foxtrick extension dynamically downloads some json files over the internet rather than bundling them with the extension[^1].  This is typically done for files that change often, and allows users to have up to date versions of these files without updating their Foxtrick version.
+The 'Foxtrick CDN' is basically a fancy way of saying the Foxtrick extension dynamically downloads some json files over the internet rather than bundling them with the extension.  This is typically done for files that change often, and allows users to have up to date versions of these files without updating their Foxtrick version.
 
 For foxtrick-ng the CDN is hosted via GitHub Pages on the cdn branch of the foxtrick-ng/foxtrick repo: [https://foxtrick-ng.github.io/foxtrick/](https://foxtrick-ng.github.io/foxtrick/)
 
@@ -31,5 +31,5 @@ There are GitHub Actions that maintain current data in the CDN:
 - Deploys CDN file changes to the Pages site [https://foxtrick-ng.github.io/foxtrick/](https://foxtrick-ng.github.io/foxtrick/)
 
 ### Notes
-[^1]: Currently Foxtrick on Android uses a res/ directory bundled with the extension rather than the CDN.  As such, it is important to merge the cdn branch back into master before releasing a new version of Foxtrick.
+Currently Foxtrick on Android uses a res/ directory bundled with the extension rather than the CDN.  As such, it is important to merge the cdn branch back into master before releasing a new version of Foxtrick.
 
