@@ -30,6 +30,9 @@ There are GitHub Actions that maintain current data in the CDN:
 - runs automatically when changes are commited to res/ in cdn branch
 - Deploys CDN file changes to the Pages site [https://foxtrick-ng.github.io/foxtrick/](https://foxtrick-ng.github.io/foxtrick/)
 
-### Notes
+### Testing PRs that update files in res/
+As long as you test 'in place' via Chrome's 'Load Unpacked' or with Mozilla's web-ext tool then Foxtrick will use the local files rather than the CDN and you will see you changes.
+
+### Foxtrick on Android and the CDN
 Currently Foxtrick on Android uses a res/ directory bundled with the extension rather than the CDN.  As such, it is important to merge the cdn branch back into master before releasing a new version of Foxtrick.
 
