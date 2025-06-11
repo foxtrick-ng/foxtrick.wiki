@@ -3,7 +3,7 @@ The 'Foxtrick CDN' is basically a fancy way of saying the Foxtrick extension dyn
 
 For foxtrick-ng the CDN is hosted via GitHub Pages on the cdn branch of the foxtrick-ng/foxtrick repo: [https://foxtrick-ng.github.io/foxtrick/](https://foxtrick-ng.github.io/foxtrick/)
 
-The CDN files are stored in the res/ directory, and includes:
+The CDN files are stored in the res/ directory, and include:
 * Url, metadata and icons for the Links modules
 * NT/U21 coach data
 * Hattrick Editors and CHPP holders
