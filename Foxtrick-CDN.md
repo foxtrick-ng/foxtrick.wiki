@@ -38,3 +38,8 @@ As long as you test 'in place' via Chrome's 'Load Unpacked' or with Mozilla's we
 ### Foxtrick on Android and the CDN
 Currently Foxtrick on Android uses a res/ directory bundled with the extension rather than the CDN.  As such, it is important to merge the cdn branch back into master before releasing a new version of Foxtrick.
 
+### What if the CDN is down?
+If a connection cannot be established to the CDN, or if files there are missing or malformed, Foxtrick will fall back as follows:
+- Promise cache (in memory)
+- Version cached in browser local store (no cache expiry on this)
+- Local version bundled with the extension
