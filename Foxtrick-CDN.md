@@ -14,13 +14,15 @@ The CDN files are stored in the res/ directory, and include:
 There are GitHub Actions that maintain current data in the CDN:
 
 **Update NT/U21 coaches in CDN**
-- runs weekly
 - Python script _maintainer/locale/updateCoaches.py_ updates _res/staff/nt.json_ and _res/staff/u20.json_ via CHPP.
 
 **Update Foxtrick staff in CDN**
-- runs weekly
 - Python script _maintainer/locale/updateFTStaff.py_ updates _res/staff/foxtrick.json_ via CHPP.
 - This script only checks for user name changes or account closure on Hattrick.  Any addition/removal or role change of users is currently done manually.  (In the past the script also polled minj's supporter list on foxtrick.org, but this function has been removed.)
+
+**Update CDN**
+- a batch workflow that calls the coaches and staff actions above
+- runs weekly
 
 **Merge master branch into CDN**
 - runs automatically when changes are commited to res/ in master branch
