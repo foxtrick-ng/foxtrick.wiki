@@ -33,7 +33,7 @@ On Windows a git install including git-bash will provide most of the POSIX utils
 https://sourceforge.net/projects/gnuwin32/files/
 
 ### Method
-By default the Makefile is configured for development testing.
+By default the Makefile is configured for in-place development testing.
 
 - `$ make` build both ff and chrome versions
 - `$ make chrome` build chrome version only
@@ -46,6 +46,6 @@ The build creates a _build-dev_ directory containing _chrome_ and _firefox_ dire
 
 - It is recommended to set your IDE to run the make targets.
 - `$ make chrome` and `$ make firefox` can be run in parallel.
-- If a change has been made to _manifest-mv2.json_ (Firefox) you must restart web-ext.
+- If a change has been made to _manifest-mv2.json_ (Firefox) you must `$ make clean-firefox firefox` and restart web-ext.
 - Dave has a basic VSCode config that streamlines some of this, and can provide it if you ask. 
 
