@@ -32,6 +32,9 @@ This is the preferred method, but requires waiting for the build to complete bef
 On Windows a git install including git-bash will provide most of the POSIX utils needed, but you will need to download a GnuWin32 version of `make` and `zip`, and have these in the PATH.
 https://sourceforge.net/projects/gnuwin32/files/
 
+The build uses tags on the Foxtrick repo to set version number.
+- `$ git fetch upstream --tags` where upstream is a remote that points to `foxtrick-ng/foxtrick`.
+
 ### Method
 By default the Makefile is configured for in-place development testing.
 
