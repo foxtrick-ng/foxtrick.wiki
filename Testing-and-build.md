@@ -7,7 +7,6 @@ The easiest way to test changes to Foxtrick is to 'test in place' i.e. without b
 However, the update to version 0.19.0.0 has some new implications for testing.
 
 1. _manifest.json_ is no longer present - replaced by _manifest-mv2.json_ and _manifest-mv3.json_
-2. module CurrencyConverter issues
 
 Now there are two ways to 'test in place', each with their own pros and cons.
 
@@ -18,7 +17,6 @@ Now there are two ways to 'test in place', each with their own pros and cons.
 This still works, but there are a couple of steps that must be done first:
 
 - Copy _manifest-mv2.json_ (Firefox) or _manifest-mv3.json_ (Chrome) to _manifest.json_
-- In _content/preferences.html_ comment out or remove the entry for _currency-converter.js_ (line 175).
 
 Be careful not to commit these changes back to the repository.
 
